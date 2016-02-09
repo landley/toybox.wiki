@@ -1,31 +1,44 @@
 Welcome to the toybox wiki!
 
+|Legend   |
+|---------|
+|Android: **A**|
+|Busybox: **B**|
+|Development: **D**|
+|Glibc: **G**|
+|Klibc: **K**|
+|Linux Standard Base: **L**|
+|Posix: **P**|
+|Sash: **S**|
+|Tizen: **T**|
+|uClinux: **U**|
+|Request: **+**|
 
-| Command | Planned/Since | Required By | Specs/Notes|
-|---------|---------------|-------------|------------|
-|[        |               |             |            |
-|access  |  |  |  |
-|acpi  |  |  |  |
-|agetty  |  |  |  |
-|alias  |  |  |  |
-|aliasall  |  |  |  |
-|ar  |  |  |  |
-|arch  |  |  |  |
-|arp  |  |  |  |
-|arping  |  |  |  |
-|at  |  |  |  |
-|awk  |  |  |  |
-|base64  |  |  |  |
-|basename  |  |  |  |
-|batch  |  |  |  |
-|bc  |  |  |  |
-|bind  |  |  |  |
-|blkid  |  |  |  |
-|blockdev  |  |  |  |
-|bootchartd  |  |  |  |
-|brcfg  |  |  |  |
-|brctl  |  |  |  |
-|bridge-utils  |  |  |  |
+|  Command   | Planned/Since | Required By | Specs/Notes|
+|------------|---------------|-------------|------------|
+|[           |               |             |            |
+|access      |ignore         |nash         |            |
+|acpi        |[0.4.6](https://github.com/landley/toybox/commit/7f4e24ed1385be7342b691c0300d6fd3aa8736cd)          |**+**        |            |
+|agetty      |               |             |            |
+|alias       |               |**B,P**      |            |
+|aliasall    |               |**S**        |            |
+|ar          |               |**D,L,P,S**  |            |
+|arch        |               |**T**        |            |
+|arp         |Pending        |**+**        |            |
+|arping      |Pending        |**+**        |            |
+|at          |               |**B,L,P**    |            |
+|awk         |v1.0           |**B,D,L,P**  |            |
+|base64      |[0.5.2](https://github.com/landley/toybox/commit/0517eb7d604da454213e42d55f477401dc7f7ebf)          |**T,+**      |            |
+|basename    |               |**D,P**      |            |
+|batch       |ignore         |**L,P**      |            |
+|bc          |               |**L,P**      |            |
+|bind        |ignore         |**U**        |            |
+|blkid       |[0.4.8](https://github.com/landley/toybox/commit/03c1b0b202dd4179d472497b08667fad8d4c4530)          |**+**        |            |
+|blockdev    |               |             |            |
+|bootchartd  |               |             |            |
+|brcfg       |               |             |            |
+|brctl       |               |             |            |
+|bridge-utils|               |             |            |
 |buildEnv  |  |  |  |
 |bunzip2  |  |  |  |
 |bzcat  |  |  |  |
